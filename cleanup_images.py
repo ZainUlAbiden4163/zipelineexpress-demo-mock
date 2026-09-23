@@ -2,6 +2,8 @@ import os
 import re
 import glob
 
+import utils.transport
+import utils.session
 # 1. Map of original path to new meaningful name
 # Paths should be relative to the public/ folder or src/assets/images/
 # But wait, we can just replace the file contents and then mv the files.
